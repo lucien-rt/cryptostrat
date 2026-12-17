@@ -1,0 +1,13 @@
+# SAFETY FIRST: ignore EVERY file, then allow only the ones listed with "!".
+# A new file (password, log, database...) is therefore never uploaded by accident.
+*
+!*/
+
+!.gitignore
+!README.md
+!LICENSE
+!docker-compose.yml
+!user_data/config.example.json
+!user_data/config_download.json
+!user_data/signal_check.py
+!user_data/strategies/*.py

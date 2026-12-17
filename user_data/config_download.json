@@ -1,0 +1,5 @@
+{
+  "exchange": { "name": "binance", "pair_whitelist": [] },
+  "stake_currency": "EUR",
+  "dry_run": true
+}
