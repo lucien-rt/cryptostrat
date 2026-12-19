@@ -45,13 +45,7 @@ DEFINITIONS
    "High" = yesterday's value is above the average of the 20 days BEFORE yesterday.
  - Times are fixed in UTC: 08:00 and 21:00 UTC = 09:00 / 22:00 Paris in winter,
    10:00 / 23:00 Paris in summer (avoids daylight-saving complications).
-
-HOW TO READ THIS FILE
- - Lines starting with "#" are comments: the computer ignores them, they are there for you.
- - The settings in CAPITAL LETTERS (section 3) are the "dials" you can turn to test variants.
- - Everything else: change only if you know why.
 """
-
 # ======================================================================================
 # SECTION 1 - IMPORTS (borrowed toolboxes)
 # ======================================================================================
